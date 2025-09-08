@@ -2,6 +2,6 @@
 2. [Hardware and Software Architecture](https://github.com/isurika23/Guitar-Pal/wiki/Hardware-and-Software-architecture)
 3. [Power Circuit](https://github.com/isurika23/Guitar-Pal/wiki/Power-Circuit)
 4. [Fret board layout](url)
-5. [Mobile app UI](url)
+5. [Mobile app UI](https://github.com/isurika23/Guitar-Pal/wiki/Mobile-App-UI)
 6. [State diagrams](url)
 7. [Test Bluetooth Connectivity](url)
