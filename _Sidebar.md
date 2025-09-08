@@ -1,1 +1,1 @@
-1. [Introduction](url)
+1. [Introduction](https://github.com/isurika23/Guitar-Pal/wiki/Introduction)
