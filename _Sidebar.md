@@ -1,2 +1,6 @@
 1. [Introduction](https://github.com/isurika23/Guitar-Pal/wiki/Introduction)
 2. [Hardware and Software Architecture](https://github.com/isurika23/Guitar-Pal/wiki/Hardware-and-Software-architecture)
+3. [Power Circuit](https://github.com/isurika23/Guitar-Pal/wiki/Power-Circuit)
+4. [Fret board layout](url)
+5. [Mobile app UI](url)
+6. [State diagrams](url)
