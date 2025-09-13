@@ -1,5 +1,6 @@
 ### Fret board layout
-<img width="312" height="656" alt="image" src="https://github.com/user-attachments/assets/91206725-2604-4295-87c7-3ff0f72dba02" />
+<img width="312" height="656" alt="image" src="https://github.com/user-attachments/assets/07eda79d-5d27-4dd4-a05e-135f6a374477" />
+
 * LEDs are indexed from open wires to frets in horizontal manner.
 
 ### Fret board light up according to Chords
