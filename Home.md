@@ -30,7 +30,7 @@ To create a low-cost, extendable guitar learning tool that:
 
 | Week(s) | Milestone                                                                 |
 |---------|---------------------------------------------------------------------------|
-| **Week 1–2** | 🔧 Research & Requirements Finalization <br>• Literature review <br>• Component sourcing (ESP32, LEDs, sensors) <br>• Confirm fretboard layout and hardware design |
+| **Week 1–2** | 🔧 Research & Requirements Finalization <br>• Component sourcing (ESP32, LEDs, sensors) <br>• Confirm fretboard layout and hardware design |
 | **Week 3–4** | 💡 Hardware Prototyping <br>• LED control with ESP32 <br>• Basic touch sensor testing <br>• Breadboard layout & power setup |
 | **Week 5–6** | 🔌 Bluetooth Communication <br>• Set up BLE with ESP32 <br>• Mobile app connects to hardware <br>• Test sending commands from app to light LEDs |
 | **Week 7–8** | 📱 Mobile App Core Features <br>• Flutter UI for chord/note selection <br>• Integrate with BLE logic <br>• Touch sensor feedback shown on app |
